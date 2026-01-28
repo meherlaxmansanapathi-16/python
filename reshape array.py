@@ -1,0 +1,10 @@
+import numpy as np
+A=np.array([1,2,3,4,5,6])
+mean_index=np.mean(A)
+print(mean_index)
+reshaped_arr=A.reshape(2,3)
+print("reshaped array is:")
+print(reshaped_arr)
+max_index=np.argmax(A)
+print(max_index)
+print(A[max_index])
